@@ -12,20 +12,43 @@ struct LicensePlateContainerView: View {
     @EnvironmentObject var model: AppModel
 
     var body: some View {
-        ViewBackground(color: .appBackground) {
-            VStack(spacing: 0) {
-                AppHeaderView().frame(maxWidth: .infinity, maxHeight: 72.0)
-                GameProgressView().frame(maxWidth: .infinity, maxHeight: 72.0)
-                if model.displayedPlates.count == 0 {
-                    EmptyListView(filterState: model.filterState).frame(maxHeight: .infinity)
-                } else {
-                    PlateGridView()
+        NavigationStack {
+            ViewBackground(color: .appBackground) {
+                VStack(spacing: 0) {
+                    GameProgressView().frame(maxWidth: .infinity, maxHeight: 72.0)
+                    if model.displayedPlates.count == 0 {
+                        EmptyListView(filterState: model.filterState).frame(maxHeight: .infinity)
+                    } else {
+                        PlateGridView()
+                    }
+                    FilterSelectorView()
+                        .frame(maxWidth: .infinity, maxHeight: 72.0)
                 }
-                FilterSelectorView()
-                    .frame(maxWidth: .infinity, maxHeight: 72.0)
+                .sheet(isPresented: $model.aboutIsShowing) {
+                    AboutView()
+                }
             }
-            .sheet(isPresented: $model.aboutIsShowing) {
-                AboutView()
+            .navigationTitle("All 50 Plates")
+            .navigationBarTitleDisplayMode(.inline)
+            .toolbarBackground(Color.appDark, for: .navigationBar)
+            .toolbarBackground(.visible, for: .navigationBar)
+            .toolbar {
+                ToolbarItem(placement: .principal) {
+                    HStack(spacing: 4) {
+                        Text("All").foregroundStyle(Color.appLight)
+                        Text("50").foregroundStyle(Color("AccentColor"))
+                        Text("Plates").foregroundStyle(Color.appLight)
+                    }
+                    .font(Font.appLargeTitle)
+                    .textCase(.uppercase)
+                }
+                ToolbarItem(placement: .topBarTrailing) {
+                    Button {
+                        model.aboutIsShowing = true
+                    } label: {
+                        Label("About", systemImage: "gear").labelStyle(.iconOnly)
+                    }
+                }
             }
         }
     }

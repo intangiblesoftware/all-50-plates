@@ -11,7 +11,6 @@
 		38667F0C29CD174D007A118D /* AboutView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 38667F0B29CD174D007A118D /* AboutView.swift */; };
 		387A068A27E93DA4009443CB /* AppModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 387A068927E93DA4009443CB /* AppModel.swift */; };
 		387A068E27E9442D009443CB /* MockDataStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 387A068D27E9442D009443CB /* MockDataStore.swift */; };
-		38A747E12A4A64B3000FCA89 /* AppHeaderView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 38A747E02A4A64B3000FCA89 /* AppHeaderView.swift */; };
 		38A747E32A4A9364000FCA89 /* GameProgressView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 38A747E22A4A9364000FCA89 /* GameProgressView.swift */; };
 		38D0A9AD26FBB2A30039D7CA /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 38FB940126E429BD0057F367 /* Assets.xcassets */; };
 		38D0A9AF26FD0C800039D7CA /* FilterSelectorView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 38D0A9AE26FD0C800039D7CA /* FilterSelectorView.swift */; };
@@ -39,7 +38,6 @@
 		38667F0B29CD174D007A118D /* AboutView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AboutView.swift; sourceTree = "<group>"; };
 		387A068927E93DA4009443CB /* AppModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppModel.swift; sourceTree = "<group>"; };
 		387A068D27E9442D009443CB /* MockDataStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MockDataStore.swift; sourceTree = "<group>"; };
-		38A747E02A4A64B3000FCA89 /* AppHeaderView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppHeaderView.swift; sourceTree = "<group>"; };
 		38A747E22A4A9364000FCA89 /* GameProgressView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GameProgressView.swift; sourceTree = "<group>"; };
 		38D0A9AE26FD0C800039D7CA /* FilterSelectorView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FilterSelectorView.swift; sourceTree = "<group>"; };
 		38FB93FA26E429BC0057F367 /* All 50 Plates.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "All 50 Plates.app"; sourceTree = BUILT_PRODUCTS_DIR; };
@@ -147,7 +145,6 @@
 			isa = PBXGroup;
 			children = (
 				38667F0B29CD174D007A118D /* AboutView.swift */,
-				38A747E02A4A64B3000FCA89 /* AppHeaderView.swift */,
 				7845FD202A48B143007C2027 /* DeveloperToolsView.swift */,
 				38D0A9AE26FD0C800039D7CA /* FilterSelectorView.swift */,
 				38A747E22A4A9364000FCA89 /* GameProgressView.swift */,
@@ -274,7 +271,6 @@
 				38D0A9AF26FD0C800039D7CA /* FilterSelectorView.swift in Sources */,
 				38FB941926E57BFF0057F367 /* DataStore.swift in Sources */,
 				3832604C26F8F8390070A692 /* Constants.swift in Sources */,
-				38A747E12A4A64B3000FCA89 /* AppHeaderView.swift in Sources */,
 				38667F0C29CD174D007A118D /* AboutView.swift in Sources */,
 				B953E637309150B40069AE78 /* PlateGridView.swift in Sources */,
 				38A747E32A4A9364000FCA89 /* GameProgressView.swift in Sources */,

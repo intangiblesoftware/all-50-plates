@@ -19,7 +19,7 @@ struct All_50_PlatesApp: App {
         WindowGroup {
             LicensePlateContainerView().environmentObject(appModel)
         }
-        .onChange(of: scenePhase) { _ in
+        .onChange(of: scenePhase) {
             // Let the app model know we're moving to the backgroud
             appModel.saveState()
         }
