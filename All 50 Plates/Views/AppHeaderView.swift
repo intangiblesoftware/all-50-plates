@@ -14,7 +14,7 @@ struct AppHeaderView: View {
         ViewBackground(color: Color.appDark) {
             HStack{
                 Group {
-                    Text("All").foregroundColor(Color.appLight).padding([.leading], 16.0)
+                    Text("All").foregroundStyle(Color.appLight).padding([.leading], 16.0)
                     Text("50").foregroundColor(Color("AccentColor"))
                     Text("Plates").foregroundColor(Color.appLight)
                 }.font(Font.appLargeTitle).textCase(.uppercase)

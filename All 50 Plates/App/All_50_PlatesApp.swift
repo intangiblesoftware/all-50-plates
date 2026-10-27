@@ -10,7 +10,7 @@ import UIKit
 
 @main
 struct All_50_PlatesApp: App {
-    @Environment (\.scenePhase) var scenePhase
+    @Environment(\.scenePhase) var scenePhase
     
     @StateObject var appModel = AppModel(dataStore: DataStore())
     
