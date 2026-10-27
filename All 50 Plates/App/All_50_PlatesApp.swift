@@ -17,7 +17,7 @@ struct All_50_PlatesApp: App {
     var body: some Scene {
         
         WindowGroup {
-            LicensePlateListView().environmentObject(appModel)
+            LicensePlateContainerView().environmentObject(appModel)
         }
         .onChange(of: scenePhase) { _ in
             // Let the app model know we're moving to the backgroud

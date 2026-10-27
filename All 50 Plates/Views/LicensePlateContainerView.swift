@@ -1,5 +1,5 @@
 //
-//  LicensePlateListView.swift
+//  LicensePlateContainerView.swift
 //  All 50 Plates
 //
 //  Created by Jim Dabrowski on 9/4/21.
@@ -7,12 +7,10 @@
 
 import SwiftUI
 
-struct LicensePlateListView: View {
+struct LicensePlateContainerView: View {
     // Watches the model for changes to the list
     @EnvironmentObject var model: AppModel
-    
-    private var impact = UIImpactFeedbackGenerator(style: .light)
-    
+
     var body: some View {
         ViewBackground(color: .appBackground) {
             VStack(spacing: 0) {
@@ -21,22 +19,7 @@ struct LicensePlateListView: View {
                 if model.displayedPlates.count == 0 {
                     EmptyListView(filterState: model.filterState).frame(maxHeight: .infinity)
                 } else {
-                    List (model.displayedPlates) { licensePlateModel in
-                        Button {
-                            impact.impactOccurred()
-                            withAnimation {
-                                model.tapped(plate: licensePlateModel)
-                            }
-                        } label: {
-                            LicensePlateView(plateModel: licensePlateModel)
-                                .listRowSeparator(.hidden)
-                        }.buttonStyle(MyButtonStyle())
-                            .listRowInsets(EdgeInsets(top: 12, leading: 16, bottom: 0, trailing: 16))
-                            .listRowSeparator(.hidden)
-                            .listRowBackground(Color.appBackground)
-                    }
-                    .scrollContentBackground(.hidden)
-                    .listStyle(.plain)
+                    PlateGridView()
                 }
                 FilterSelectorView()
                     .frame(maxWidth: .infinity, maxHeight: 72.0)
@@ -86,12 +69,12 @@ struct EmptyListView: View {
     }
 }
 
-struct StatePlateListView_Previews: PreviewProvider {
+struct LicensePlateContainerView_Previews: PreviewProvider {
     static var previews: some View {
         Group {
-            LicensePlateListView()
+            LicensePlateContainerView()
                 .environmentObject(AppModel(dataStore: MockDataStore()))
-                .previewDisplayName("List View")
+                .previewDisplayName("Grid View")
             EmptyListView(filterState: .found)
                 .previewDisplayName("Empty Found View")
             EmptyListView(filterState: .notFound)
@@ -99,5 +82,3 @@ struct StatePlateListView_Previews: PreviewProvider {
         }
     }
 }
-
-

@@ -16,7 +16,7 @@
 		38D0A9AD26FBB2A30039D7CA /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 38FB940126E429BD0057F367 /* Assets.xcassets */; };
 		38D0A9AF26FD0C800039D7CA /* FilterSelectorView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 38D0A9AE26FD0C800039D7CA /* FilterSelectorView.swift */; };
 		38FB93FE26E429BC0057F367 /* All_50_PlatesApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 38FB93FD26E429BC0057F367 /* All_50_PlatesApp.swift */; };
-		38FB940026E429BC0057F367 /* LicensePlateListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 38FB93FF26E429BC0057F367 /* LicensePlateListView.swift */; };
+		38FB940026E429BC0057F367 /* LicensePlateContainerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 38FB93FF26E429BC0057F367 /* LicensePlateContainerView.swift */; };
 		38FB940526E429BD0057F367 /* Preview Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 38FB940426E429BD0057F367 /* Preview Assets.xcassets */; };
 		38FB940D26E429FF0057F367 /* plates.plist in Resources */ = {isa = PBXBuildFile; fileRef = 38FB940C26E429FF0057F367 /* plates.plist */; };
 		38FB940F26E434000057F367 /* LicensePlateModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 38FB940E26E434000057F367 /* LicensePlateModel.swift */; };
@@ -30,6 +30,7 @@
 		7845FD282A48C3DF007C2027 /* FontUtils.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7845FD272A48C3DF007C2027 /* FontUtils.swift */; };
 		7845FD2A2A48C763007C2027 /* HapticUtils.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7845FD292A48C763007C2027 /* HapticUtils.swift */; };
 		78D564952A6D3D260037C7C2 /* SegmentsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 78D564942A6D3D260037C7C2 /* SegmentsView.swift */; };
+		B953E637309150B40069AE78 /* PlateGridView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B953E636309150B40069AE78 /* PlateGridView.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
@@ -43,7 +44,7 @@
 		38D0A9AE26FD0C800039D7CA /* FilterSelectorView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FilterSelectorView.swift; sourceTree = "<group>"; };
 		38FB93FA26E429BC0057F367 /* All 50 Plates.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "All 50 Plates.app"; sourceTree = BUILT_PRODUCTS_DIR; };
 		38FB93FD26E429BC0057F367 /* All_50_PlatesApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = All_50_PlatesApp.swift; sourceTree = "<group>"; };
-		38FB93FF26E429BC0057F367 /* LicensePlateListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LicensePlateListView.swift; sourceTree = "<group>"; };
+		38FB93FF26E429BC0057F367 /* LicensePlateContainerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LicensePlateContainerView.swift; sourceTree = "<group>"; };
 		38FB940126E429BD0057F367 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
 		38FB940426E429BD0057F367 /* Preview Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = "Preview Assets.xcassets"; sourceTree = "<group>"; };
 		38FB940626E429BD0057F367 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
@@ -59,6 +60,7 @@
 		7845FD272A48C3DF007C2027 /* FontUtils.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FontUtils.swift; sourceTree = "<group>"; };
 		7845FD292A48C763007C2027 /* HapticUtils.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HapticUtils.swift; sourceTree = "<group>"; };
 		78D564942A6D3D260037C7C2 /* SegmentsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SegmentsView.swift; sourceTree = "<group>"; };
+		B953E636309150B40069AE78 /* PlateGridView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PlateGridView.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -144,13 +146,14 @@
 		38FB941226E435E10057F367 /* Views */ = {
 			isa = PBXGroup;
 			children = (
-				38A747E02A4A64B3000FCA89 /* AppHeaderView.swift */,
-				38A747E22A4A9364000FCA89 /* GameProgressView.swift */,
-				38FB93FF26E429BC0057F367 /* LicensePlateListView.swift */,
-				38FB941A26E588620057F367 /* LicensePlateView.swift */,
-				38D0A9AE26FD0C800039D7CA /* FilterSelectorView.swift */,
 				38667F0B29CD174D007A118D /* AboutView.swift */,
+				38A747E02A4A64B3000FCA89 /* AppHeaderView.swift */,
 				7845FD202A48B143007C2027 /* DeveloperToolsView.swift */,
+				38D0A9AE26FD0C800039D7CA /* FilterSelectorView.swift */,
+				38A747E22A4A9364000FCA89 /* GameProgressView.swift */,
+				38FB93FF26E429BC0057F367 /* LicensePlateContainerView.swift */,
+				38FB941A26E588620057F367 /* LicensePlateView.swift */,
+				B953E636309150B40069AE78 /* PlateGridView.swift */,
 			);
 			path = Views;
 			sourceTree = "<group>";
@@ -259,7 +262,7 @@
 				7845FD1F2A48B02A007C2027 /* VScrollView.swift in Sources */,
 				38FB941B26E588620057F367 /* LicensePlateView.swift in Sources */,
 				7845FD212A48B143007C2027 /* DeveloperToolsView.swift in Sources */,
-				38FB940026E429BC0057F367 /* LicensePlateListView.swift in Sources */,
+				38FB940026E429BC0057F367 /* LicensePlateContainerView.swift in Sources */,
 				38FB940F26E434000057F367 /* LicensePlateModel.swift in Sources */,
 				7845FD2A2A48C763007C2027 /* HapticUtils.swift in Sources */,
 				387A068A27E93DA4009443CB /* AppModel.swift in Sources */,
@@ -273,6 +276,7 @@
 				3832604C26F8F8390070A692 /* Constants.swift in Sources */,
 				38A747E12A4A64B3000FCA89 /* AppHeaderView.swift in Sources */,
 				38667F0C29CD174D007A118D /* AboutView.swift in Sources */,
+				B953E637309150B40069AE78 /* PlateGridView.swift in Sources */,
 				38A747E32A4A9364000FCA89 /* GameProgressView.swift in Sources */,
 				78459BBB2A75D93300CC04A2 /* ListFilterState.swift in Sources */,
 			);
