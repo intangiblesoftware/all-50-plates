@@ -37,6 +37,8 @@ struct LicensePlateView: View {
                 .font(.caption)
                 .foregroundColor(Color.appSubtext)
                 .lineLimit(1)
+                .minimumScaleFactor(0.8)
+                .padding(.horizontal, 8)
                 .padding(.bottom, 8)
         }
         .background(Color.appCardBackground)

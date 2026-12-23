@@ -105,3 +105,32 @@ struct LicensePlateContainerView_Previews: PreviewProvider {
         }
     }
 }
+
+#if DEBUG
+/// Every plate is found, with one date in each month, using the longest day numbers, so the
+/// "Found:" line is as wide as it gets. Pick a narrow device or a split view to see truncation.
+private struct LongDatesStore: LicensePlateStoreProtocol {
+    func fetch() -> [LicensePlateModel] {
+        let samples: [(String, String, String)] = [
+            ("Alabama", "AL", "2026-01-28"), ("Alaska", "AK", "2026-02-28"),
+            ("Arizona", "AZ", "2026-03-30"), ("Arkansas", "AR", "2026-04-30"),
+            ("California", "CA", "2026-05-31"), ("Colorado", "CO", "2026-06-30"),
+            ("Connecticut", "CT", "2026-07-31"), ("Delaware", "DE", "2026-08-31"),
+            ("Florida", "FL", "2026-09-30"), ("Georgia", "GA", "2026-10-31"),
+            ("Hawaii", "HI", "2026-11-30"), ("Idaho", "ID", "2026-12-31")
+        ]
+        return samples.map {
+            LicensePlateModel(state: $0.0, plate: $0.1, found: true, date: "\($0.2)T12:00:00Z")
+        }
+    }
+    func store(plates: [LicensePlateModel]) { }
+    func reset() { }
+}
+
+#Preview("Long Dates") {
+    let model = AppModel(dataStore: LongDatesStore())
+    model.filterState = .found
+    return LicensePlateContainerView()
+        .environmentObject(model)
+}
+#endif
