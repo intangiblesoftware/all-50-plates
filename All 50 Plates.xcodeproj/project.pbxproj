@@ -416,8 +416,10 @@
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
 				ASSETCATALOG_COMPILER_INCLUDE_ALL_APPICON_ASSETS = YES;
 				CODE_SIGN_ENTITLEMENTS = "All 50 Plates/All 50 Plates.entitlements";
+				CODE_SIGN_IDENTITY = "Apple Development";
 				CODE_SIGN_STYLE = Automatic;
 				DEVELOPMENT_ASSET_PATHS = "\"All 50 Plates/Preview Content\"";
+				DEVELOPMENT_TEAM = CRBB3K29X3;
 				ENABLE_PREVIEWS = YES;
 				INFOPLIST_FILE = "All 50 Plates/App/Info.plist";
 				INFOPLIST_KEY_CFBundleDisplayName = "All 50 Plates";
@@ -430,6 +432,7 @@
 				MARKETING_VERSION = 1.4.0;
 				PRODUCT_BUNDLE_IDENTIFIER = "com.intangiblesoftware.all-50-plates";
 				PRODUCT_NAME = "$(TARGET_NAME)";
+				PROVISIONING_PROFILE_SPECIFIER = "";
 				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
 				SUPPORTS_MACCATALYST = NO;
 				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
@@ -446,8 +449,10 @@
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
 				ASSETCATALOG_COMPILER_INCLUDE_ALL_APPICON_ASSETS = YES;
 				CODE_SIGN_ENTITLEMENTS = "All 50 Plates/All 50 Plates.entitlements";
+				CODE_SIGN_IDENTITY = "Apple Development";
 				CODE_SIGN_STYLE = Automatic;
 				DEVELOPMENT_ASSET_PATHS = "\"All 50 Plates/Preview Content\"";
+				DEVELOPMENT_TEAM = CRBB3K29X3;
 				ENABLE_PREVIEWS = YES;
 				INFOPLIST_FILE = "All 50 Plates/App/Info.plist";
 				INFOPLIST_KEY_CFBundleDisplayName = "All 50 Plates";
@@ -460,6 +465,7 @@
 				MARKETING_VERSION = 1.4.0;
 				PRODUCT_BUNDLE_IDENTIFIER = "com.intangiblesoftware.all-50-plates";
 				PRODUCT_NAME = "$(TARGET_NAME)";
+				PROVISIONING_PROFILE_SPECIFIER = "";
 				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
 				SUPPORTS_MACCATALYST = NO;
 				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
