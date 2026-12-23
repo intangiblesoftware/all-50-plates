@@ -29,6 +29,7 @@
 		7845FD282A48C3DF007C2027 /* FontUtils.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7845FD272A48C3DF007C2027 /* FontUtils.swift */; };
 		7845FD2A2A48C763007C2027 /* HapticUtils.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7845FD292A48C763007C2027 /* HapticUtils.swift */; };
 		78D564952A6D3D260037C7C2 /* SegmentsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 78D564942A6D3D260037C7C2 /* SegmentsView.swift */; };
+		A5C0DE012F0000010000AA01 /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = A5C0DE012F0000010000AA02 /* PrivacyInfo.xcprivacy */; };
 		B953E637309150B40069AE78 /* PlateGridView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B953E636309150B40069AE78 /* PlateGridView.swift */; };
 /* End PBXBuildFile section */
 
@@ -58,6 +59,7 @@
 		7845FD272A48C3DF007C2027 /* FontUtils.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FontUtils.swift; sourceTree = "<group>"; };
 		7845FD292A48C763007C2027 /* HapticUtils.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HapticUtils.swift; sourceTree = "<group>"; };
 		78D564942A6D3D260037C7C2 /* SegmentsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SegmentsView.swift; sourceTree = "<group>"; };
+		A5C0DE012F0000010000AA02 /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; lastKnownFileType = text.xml; path = PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
 		B953E636309150B40069AE78 /* PlateGridView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PlateGridView.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
@@ -161,6 +163,7 @@
 				38FB940126E429BD0057F367 /* Assets.xcassets */,
 				7845FD252A48BE1F007C2027 /* Colors.xcassets */,
 				38FB940C26E429FF0057F367 /* plates.plist */,
+				A5C0DE012F0000010000AA02 /* PrivacyInfo.xcprivacy */,
 			);
 			path = Resources;
 			sourceTree = "<group>";
@@ -246,6 +249,7 @@
 				7845FD262A48BE1F007C2027 /* Colors.xcassets in Resources */,
 				38D0A9AD26FBB2A30039D7CA /* Assets.xcassets in Resources */,
 				38FB940D26E429FF0057F367 /* plates.plist in Resources */,
+				A5C0DE012F0000010000AA01 /* PrivacyInfo.xcprivacy in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -335,7 +339,7 @@
 				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
 				GCC_WARN_UNUSED_FUNCTION = YES;
 				GCC_WARN_UNUSED_VARIABLE = YES;
-				IPHONEOS_DEPLOYMENT_TARGET = 18.6;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
 				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
 				MTL_FAST_MATH = YES;
 				ONLY_ACTIVE_ARCH = YES;
@@ -394,7 +398,7 @@
 				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
 				GCC_WARN_UNUSED_FUNCTION = YES;
 				GCC_WARN_UNUSED_VARIABLE = YES;
-				IPHONEOS_DEPLOYMENT_TARGET = 18.6;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
 				MTL_ENABLE_DEBUG_INFO = NO;
 				MTL_FAST_MATH = YES;
 				SDKROOT = iphoneos;
@@ -418,7 +422,7 @@
 				INFOPLIST_FILE = "All 50 Plates/App/Info.plist";
 				INFOPLIST_KEY_CFBundleDisplayName = "All 50 Plates";
 				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.kids-games";
-				IPHONEOS_DEPLOYMENT_TARGET = 18.6;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
@@ -448,7 +452,7 @@
 				INFOPLIST_FILE = "All 50 Plates/App/Info.plist";
 				INFOPLIST_KEY_CFBundleDisplayName = "All 50 Plates";
 				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.kids-games";
-				IPHONEOS_DEPLOYMENT_TARGET = 18.6;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
