@@ -3,7 +3,7 @@
 	archiveVersion = 1;
 	classes = {
 	};
-	objectVersion = 53;
+	objectVersion = 54;
 	objects = {
 
 /* Begin PBXBuildFile section */
@@ -11,12 +11,11 @@
 		38667F0C29CD174D007A118D /* AboutView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 38667F0B29CD174D007A118D /* AboutView.swift */; };
 		387A068A27E93DA4009443CB /* AppModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 387A068927E93DA4009443CB /* AppModel.swift */; };
 		387A068E27E9442D009443CB /* MockDataStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 387A068D27E9442D009443CB /* MockDataStore.swift */; };
-		38A747E12A4A64B3000FCA89 /* AppHeaderView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 38A747E02A4A64B3000FCA89 /* AppHeaderView.swift */; };
 		38A747E32A4A9364000FCA89 /* GameProgressView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 38A747E22A4A9364000FCA89 /* GameProgressView.swift */; };
 		38D0A9AD26FBB2A30039D7CA /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 38FB940126E429BD0057F367 /* Assets.xcassets */; };
 		38D0A9AF26FD0C800039D7CA /* FilterSelectorView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 38D0A9AE26FD0C800039D7CA /* FilterSelectorView.swift */; };
 		38FB93FE26E429BC0057F367 /* All_50_PlatesApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 38FB93FD26E429BC0057F367 /* All_50_PlatesApp.swift */; };
-		38FB940026E429BC0057F367 /* LicensePlateListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 38FB93FF26E429BC0057F367 /* LicensePlateListView.swift */; };
+		38FB940026E429BC0057F367 /* LicensePlateContainerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 38FB93FF26E429BC0057F367 /* LicensePlateContainerView.swift */; };
 		38FB940526E429BD0057F367 /* Preview Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 38FB940426E429BD0057F367 /* Preview Assets.xcassets */; };
 		38FB940D26E429FF0057F367 /* plates.plist in Resources */ = {isa = PBXBuildFile; fileRef = 38FB940C26E429FF0057F367 /* plates.plist */; };
 		38FB940F26E434000057F367 /* LicensePlateModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 38FB940E26E434000057F367 /* LicensePlateModel.swift */; };
@@ -26,11 +25,12 @@
 		7845FD1D2A48AF6D007C2027 /* ViewBackground.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7845FD1C2A48AF6D007C2027 /* ViewBackground.swift */; };
 		7845FD1F2A48B02A007C2027 /* VScrollView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7845FD1E2A48B02A007C2027 /* VScrollView.swift */; };
 		7845FD212A48B143007C2027 /* DeveloperToolsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7845FD202A48B143007C2027 /* DeveloperToolsView.swift */; };
-		7845FD242A48BE0D007C2027 /* ColorUtils.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7845FD232A48BE0D007C2027 /* ColorUtils.swift */; };
 		7845FD262A48BE1F007C2027 /* Colors.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 7845FD252A48BE1F007C2027 /* Colors.xcassets */; };
 		7845FD282A48C3DF007C2027 /* FontUtils.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7845FD272A48C3DF007C2027 /* FontUtils.swift */; };
 		7845FD2A2A48C763007C2027 /* HapticUtils.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7845FD292A48C763007C2027 /* HapticUtils.swift */; };
 		78D564952A6D3D260037C7C2 /* SegmentsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 78D564942A6D3D260037C7C2 /* SegmentsView.swift */; };
+		A5C0DE012F0000010000AA01 /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = A5C0DE012F0000010000AA02 /* PrivacyInfo.xcprivacy */; };
+		B953E637309150B40069AE78 /* PlateGridView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B953E636309150B40069AE78 /* PlateGridView.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
@@ -39,12 +39,11 @@
 		38667F0B29CD174D007A118D /* AboutView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AboutView.swift; sourceTree = "<group>"; };
 		387A068927E93DA4009443CB /* AppModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppModel.swift; sourceTree = "<group>"; };
 		387A068D27E9442D009443CB /* MockDataStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MockDataStore.swift; sourceTree = "<group>"; };
-		38A747E02A4A64B3000FCA89 /* AppHeaderView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppHeaderView.swift; sourceTree = "<group>"; };
 		38A747E22A4A9364000FCA89 /* GameProgressView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GameProgressView.swift; sourceTree = "<group>"; };
 		38D0A9AE26FD0C800039D7CA /* FilterSelectorView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FilterSelectorView.swift; sourceTree = "<group>"; };
 		38FB93FA26E429BC0057F367 /* All 50 Plates.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "All 50 Plates.app"; sourceTree = BUILT_PRODUCTS_DIR; };
 		38FB93FD26E429BC0057F367 /* All_50_PlatesApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = All_50_PlatesApp.swift; sourceTree = "<group>"; };
-		38FB93FF26E429BC0057F367 /* LicensePlateListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LicensePlateListView.swift; sourceTree = "<group>"; };
+		38FB93FF26E429BC0057F367 /* LicensePlateContainerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LicensePlateContainerView.swift; sourceTree = "<group>"; };
 		38FB940126E429BD0057F367 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
 		38FB940426E429BD0057F367 /* Preview Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = "Preview Assets.xcassets"; sourceTree = "<group>"; };
 		38FB940626E429BD0057F367 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
@@ -56,11 +55,12 @@
 		7845FD1C2A48AF6D007C2027 /* ViewBackground.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ViewBackground.swift; sourceTree = "<group>"; };
 		7845FD1E2A48B02A007C2027 /* VScrollView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VScrollView.swift; sourceTree = "<group>"; };
 		7845FD202A48B143007C2027 /* DeveloperToolsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DeveloperToolsView.swift; sourceTree = "<group>"; };
-		7845FD232A48BE0D007C2027 /* ColorUtils.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ColorUtils.swift; sourceTree = "<group>"; };
 		7845FD252A48BE1F007C2027 /* Colors.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Colors.xcassets; sourceTree = "<group>"; };
 		7845FD272A48C3DF007C2027 /* FontUtils.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FontUtils.swift; sourceTree = "<group>"; };
 		7845FD292A48C763007C2027 /* HapticUtils.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HapticUtils.swift; sourceTree = "<group>"; };
 		78D564942A6D3D260037C7C2 /* SegmentsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SegmentsView.swift; sourceTree = "<group>"; };
+		A5C0DE012F0000010000AA02 /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; lastKnownFileType = text.xml; path = PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
+		B953E636309150B40069AE78 /* PlateGridView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PlateGridView.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -146,13 +146,13 @@
 		38FB941226E435E10057F367 /* Views */ = {
 			isa = PBXGroup;
 			children = (
-				38A747E02A4A64B3000FCA89 /* AppHeaderView.swift */,
-				38A747E22A4A9364000FCA89 /* GameProgressView.swift */,
-				38FB93FF26E429BC0057F367 /* LicensePlateListView.swift */,
-				38FB941A26E588620057F367 /* LicensePlateView.swift */,
-				38D0A9AE26FD0C800039D7CA /* FilterSelectorView.swift */,
 				38667F0B29CD174D007A118D /* AboutView.swift */,
 				7845FD202A48B143007C2027 /* DeveloperToolsView.swift */,
+				38D0A9AE26FD0C800039D7CA /* FilterSelectorView.swift */,
+				38A747E22A4A9364000FCA89 /* GameProgressView.swift */,
+				38FB93FF26E429BC0057F367 /* LicensePlateContainerView.swift */,
+				38FB941A26E588620057F367 /* LicensePlateView.swift */,
+				B953E636309150B40069AE78 /* PlateGridView.swift */,
 			);
 			path = Views;
 			sourceTree = "<group>";
@@ -163,6 +163,7 @@
 				38FB940126E429BD0057F367 /* Assets.xcassets */,
 				7845FD252A48BE1F007C2027 /* Colors.xcassets */,
 				38FB940C26E429FF0057F367 /* plates.plist */,
+				A5C0DE012F0000010000AA02 /* PrivacyInfo.xcprivacy */,
 			);
 			path = Resources;
 			sourceTree = "<group>";
@@ -180,7 +181,6 @@
 		7845FD222A48BDF9007C2027 /* Utilities */ = {
 			isa = PBXGroup;
 			children = (
-				7845FD232A48BE0D007C2027 /* ColorUtils.swift */,
 				7845FD272A48C3DF007C2027 /* FontUtils.swift */,
 				7845FD292A48C763007C2027 /* HapticUtils.swift */,
 			);
@@ -215,7 +215,7 @@
 			attributes = {
 				BuildIndependentTargetsInParallel = YES;
 				LastSwiftUpdateCheck = 1250;
-				LastUpgradeCheck = 1430;
+				LastUpgradeCheck = 2710;
 				TargetAttributes = {
 					38FB93F926E429BC0057F367 = {
 						CreatedOnToolsVersion = 12.5;
@@ -249,6 +249,7 @@
 				7845FD262A48BE1F007C2027 /* Colors.xcassets in Resources */,
 				38D0A9AD26FBB2A30039D7CA /* Assets.xcassets in Resources */,
 				38FB940D26E429FF0057F367 /* plates.plist in Resources */,
+				A5C0DE012F0000010000AA01 /* PrivacyInfo.xcprivacy in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -260,10 +261,9 @@
 			buildActionMask = 2147483647;
 			files = (
 				7845FD1F2A48B02A007C2027 /* VScrollView.swift in Sources */,
-				7845FD242A48BE0D007C2027 /* ColorUtils.swift in Sources */,
 				38FB941B26E588620057F367 /* LicensePlateView.swift in Sources */,
 				7845FD212A48B143007C2027 /* DeveloperToolsView.swift in Sources */,
-				38FB940026E429BC0057F367 /* LicensePlateListView.swift in Sources */,
+				38FB940026E429BC0057F367 /* LicensePlateContainerView.swift in Sources */,
 				38FB940F26E434000057F367 /* LicensePlateModel.swift in Sources */,
 				7845FD2A2A48C763007C2027 /* HapticUtils.swift in Sources */,
 				387A068A27E93DA4009443CB /* AppModel.swift in Sources */,
@@ -275,8 +275,8 @@
 				38D0A9AF26FD0C800039D7CA /* FilterSelectorView.swift in Sources */,
 				38FB941926E57BFF0057F367 /* DataStore.swift in Sources */,
 				3832604C26F8F8390070A692 /* Constants.swift in Sources */,
-				38A747E12A4A64B3000FCA89 /* AppHeaderView.swift in Sources */,
 				38667F0C29CD174D007A118D /* AboutView.swift in Sources */,
+				B953E637309150B40069AE78 /* PlateGridView.swift in Sources */,
 				38A747E32A4A9364000FCA89 /* GameProgressView.swift in Sources */,
 				78459BBB2A75D93300CC04A2 /* ListFilterState.swift in Sources */,
 			);
@@ -289,6 +289,7 @@
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
 				CLANG_ANALYZER_NONNULL = YES;
 				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
 				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
@@ -320,8 +321,10 @@
 				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
 				COPY_PHASE_STRIP = NO;
 				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = CRBB3K29X3;
 				ENABLE_STRICT_OBJC_MSGSEND = YES;
 				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
 				GCC_C_LANGUAGE_STANDARD = gnu11;
 				GCC_DYNAMIC_NO_PIC = NO;
 				GCC_NO_COMMON_BLOCKS = YES;
@@ -336,11 +339,12 @@
 				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
 				GCC_WARN_UNUSED_FUNCTION = YES;
 				GCC_WARN_UNUSED_VARIABLE = YES;
-				IPHONEOS_DEPLOYMENT_TARGET = 14.5;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
 				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
 				MTL_FAST_MATH = YES;
 				ONLY_ACTIVE_ARCH = YES;
 				SDKROOT = iphoneos;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
 				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
 				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
 			};
@@ -350,6 +354,7 @@
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
 				CLANG_ANALYZER_NONNULL = YES;
 				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
 				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
@@ -381,8 +386,10 @@
 				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
 				COPY_PHASE_STRIP = NO;
 				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = CRBB3K29X3;
 				ENABLE_NS_ASSERTIONS = NO;
 				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
 				GCC_C_LANGUAGE_STANDARD = gnu11;
 				GCC_NO_COMMON_BLOCKS = YES;
 				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
@@ -391,10 +398,11 @@
 				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
 				GCC_WARN_UNUSED_FUNCTION = YES;
 				GCC_WARN_UNUSED_VARIABLE = YES;
-				IPHONEOS_DEPLOYMENT_TARGET = 14.5;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
 				MTL_ENABLE_DEBUG_INFO = NO;
 				MTL_FAST_MATH = YES;
 				SDKROOT = iphoneos;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
 				SWIFT_COMPILATION_MODE = wholemodule;
 				SWIFT_OPTIMIZATION_LEVEL = "-O";
 				VALIDATE_PRODUCT = YES;
@@ -408,6 +416,7 @@
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
 				ASSETCATALOG_COMPILER_INCLUDE_ALL_APPICON_ASSETS = YES;
 				CODE_SIGN_ENTITLEMENTS = "All 50 Plates/All 50 Plates.entitlements";
+				CODE_SIGN_IDENTITY = "Apple Development";
 				CODE_SIGN_STYLE = Automatic;
 				DEVELOPMENT_ASSET_PATHS = "\"All 50 Plates/Preview Content\"";
 				DEVELOPMENT_TEAM = CRBB3K29X3;
@@ -415,19 +424,21 @@
 				INFOPLIST_FILE = "All 50 Plates/App/Info.plist";
 				INFOPLIST_KEY_CFBundleDisplayName = "All 50 Plates";
 				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.kids-games";
-				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
 				);
-				MARKETING_VERSION = 1.3.1;
+				MARKETING_VERSION = 1.4.0;
 				PRODUCT_BUNDLE_IDENTIFIER = "com.intangiblesoftware.all-50-plates";
 				PRODUCT_NAME = "$(TARGET_NAME)";
+				PROVISIONING_PROFILE_SPECIFIER = "";
 				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
 				SUPPORTS_MACCATALYST = NO;
 				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
 				SWIFT_VERSION = 5.0;
-				TARGETED_DEVICE_FAMILY = 1;
+				TARGETED_DEVICE_FAMILY = "1,2";
 			};
 			name = Debug;
 		};
@@ -438,6 +449,7 @@
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
 				ASSETCATALOG_COMPILER_INCLUDE_ALL_APPICON_ASSETS = YES;
 				CODE_SIGN_ENTITLEMENTS = "All 50 Plates/All 50 Plates.entitlements";
+				CODE_SIGN_IDENTITY = "Apple Development";
 				CODE_SIGN_STYLE = Automatic;
 				DEVELOPMENT_ASSET_PATHS = "\"All 50 Plates/Preview Content\"";
 				DEVELOPMENT_TEAM = CRBB3K29X3;
@@ -445,19 +457,21 @@
 				INFOPLIST_FILE = "All 50 Plates/App/Info.plist";
 				INFOPLIST_KEY_CFBundleDisplayName = "All 50 Plates";
 				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.kids-games";
-				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
 				);
-				MARKETING_VERSION = 1.3.1;
+				MARKETING_VERSION = 1.4.0;
 				PRODUCT_BUNDLE_IDENTIFIER = "com.intangiblesoftware.all-50-plates";
 				PRODUCT_NAME = "$(TARGET_NAME)";
+				PROVISIONING_PROFILE_SPECIFIER = "";
 				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
 				SUPPORTS_MACCATALYST = NO;
 				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
 				SWIFT_VERSION = 5.0;
-				TARGETED_DEVICE_FAMILY = 1;
+				TARGETED_DEVICE_FAMILY = "1,2";
 			};
 			name = Release;
 		};

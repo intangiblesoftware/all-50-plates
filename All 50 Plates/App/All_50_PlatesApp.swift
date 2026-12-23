@@ -10,16 +10,16 @@ import UIKit
 
 @main
 struct All_50_PlatesApp: App {
-    @Environment (\.scenePhase) var scenePhase
+    @Environment(\.scenePhase) var scenePhase
     
     @StateObject var appModel = AppModel(dataStore: DataStore())
     
     var body: some Scene {
         
         WindowGroup {
-            LicensePlateListView().environmentObject(appModel)
+            LicensePlateContainerView().environmentObject(appModel)
         }
-        .onChange(of: scenePhase) { _ in
+        .onChange(of: scenePhase) {
             // Let the app model know we're moving to the backgroud
             appModel.saveState()
         }

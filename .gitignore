@@ -91,3 +91,10 @@ fastlane/test_output
 # https://github.com/johnno1962/injectionforxcode
 
 iOSInjectionProject/
+
+# Agent setup
+/feedback/inbox/*
+!/feedback/inbox/README.md
+.swiftpm/
+*.xcuserstate
+build.log
